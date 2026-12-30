@@ -4,7 +4,7 @@
   "description": "OpenCode Go 套餐余量监控（DSH 插件）：独立全局面板显示 5h / 本周 / 本月剩余百分比、重置倒计时，并把摘要放进侧栏气泡；API key 只在宿主侧使用。",
   "type": "module",
   "main": "index.js",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "unhuman1146",
   "keywords": [
     "dsh-plugin",
