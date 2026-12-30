@@ -87,4 +87,6 @@ DSH Desktop 里，宿主（dsh 核心）是 Electron 拉起的一个独立子进
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
+
+Previously released MIT-licensed versions retain their original license. Third-party components retain their respective licenses.
